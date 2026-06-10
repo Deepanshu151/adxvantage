@@ -7,6 +7,7 @@ import {
 import { SiteHeader } from "@/components/site-header";
 import { HeroDashboard } from "@/components/hero-dashboard";
 import { Counter, useInView } from "@/components/counter";
+import logo from "@/assets/advantage-logo.png";
 
 export function HomePage() {
   return (
@@ -606,12 +607,7 @@ function Footer() {
         <div className="grid lg:grid-cols-[1.4fr_1fr_1fr_1fr] gap-10">
           <div>
             <div className="flex items-center gap-2.5">
-              <div className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-brand">
-                <svg viewBox="0 0 24 24" className="h-5 w-5 text-white" fill="none">
-                  <path d="M4 18 L10 6 L14 14 L20 4" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
-                  <circle cx="20" cy="4" r="1.8" fill="currentColor"/>
-                </svg>
-              </div>
+              <img src={logo} alt="AdVantage" className="h-10 w-10 object-contain" />
               <span className="font-display text-xl font-bold">AdVantage</span>
             </div>
             <p className="mt-4 text-sm text-white/65 max-w-xs">
